@@ -2,4 +2,10 @@
 
 colorlog
 pytest
-pytest-homeassistant-custom-component
+# Pin PHACC: its current release pins homeassistant==2026.10.4. With the HA
+# requirement unpinned, the 2026.12.0 final release (2026-12-02) made pip
+# backtrack through every PHACC version and land on the 2021 stack
+# (pytest 6.2.2 + pluggy 1.0.0.dev0), whose assertion rewriter crashes on
+# Python 3.15 AST. Bump this pin together with homeassistant when PHACC
+# publishes a release matching the current HA version.
+pytest-homeassistant-custom-component==0.13.375
