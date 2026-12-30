@@ -12,4 +12,4 @@ pytest-homeassistant-custom-component==0.13.375
 
 # The pinned HA test fixtures mock recover_adapter, removed in habluetooth 10.
 # Revisit this pin when updating the Home Assistant test plugin.
-habluetooth==9.0.0
+habluetooth==10.0.1
